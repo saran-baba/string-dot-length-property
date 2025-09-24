@@ -11,6 +11,7 @@ Your task is to:
   - Assign the length of each string to its corresponding length variable.
   - Ensure that each length variable contains the correct value.
 
+  the-string-dot-length-property.js
 */
 
 // Starter Code (Pre-filled):
@@ -25,6 +26,12 @@ let lengthTwo;   // Length of stringTwo
 let lengthThree; // Length of stringThree
 
 // Your code here
+lengthOne = stringOne.length;
+lengthTwo = stringTwo.length;
+lengthThree = stringThree.length;
+console.log(stringOne + " length is : " +lengthOne);
+console.log(stringTwo + " length is : " +lengthTwo);
+console.log(stringThree + " length is : " +lengthThree);
 
 
 
